@@ -818,3 +818,146 @@ animationの行の「0.05s」が文字の出現のなめらかさで、大きい
 	.pc {display: block;}
 
 	}/*追加指定ここまで*/
+
+
+/*サービスの流れ（フロー）
+---------------------------------------------------------------------------*/
+/*フローセクション*/
+.flow-section {
+	margin-top: 2rem;
+}
+
+/*フローコンテナ*/
+.flow-container {
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+/*各ステップ*/
+.flow-step {
+	display: flex;
+	align-items: flex-start;
+	gap: 1rem;
+	background: #fff;
+	padding: 1.5rem;
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+	transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.flow-step:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+/*ステップ番号*/
+.flow-number {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 50px;
+}
+
+.flow-number .step-label {
+	font-size: 0.7rem;
+	font-weight: bold;
+	color: var(--primary-color);
+	letter-spacing: 0.05em;
+}
+
+.flow-number .step-num {
+	font-family: "Reddit Sans", sans-serif;
+	font-size: 2rem;
+	font-weight: 700;
+	color: var(--primary-color);
+	line-height: 1;
+}
+
+/*アイコン*/
+.flow-icon {
+	flex-shrink: 0;
+}
+
+.flow-icon svg {
+	display: block;
+}
+
+/*コンテンツ*/
+.flow-content {
+	flex: 1;
+}
+
+.flow-content h3 {
+	display: inline-block;
+	margin: 0 0 0.5rem 0;
+	font-size: 1.2rem;
+	border-bottom: 2px solid var(--primary-color);
+	padding-bottom: 0.2rem;
+}
+
+.flow-content p {
+	margin: 0;
+	font-size: 0.95rem;
+	line-height: 1.8;
+}
+
+/*矢印*/
+.flow-arrow {
+	display: flex;
+	justify-content: center;
+	padding: 0.5rem 0;
+}
+
+.flow-arrow svg {
+	transform: rotate(90deg);
+}
+
+	/*画面幅600px以下の追加指定*/
+	@media screen and (max-width:600px) {
+
+	.flow-step {
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 1.2rem;
+	}
+
+	.flow-number {
+		flex-direction: row;
+		gap: 0.3rem;
+	}
+
+	.flow-number .step-num {
+		font-size: 1.5rem;
+	}
+
+	.flow-content h3 {
+		font-size: 1.1rem;
+	}
+
+	.flow-content p {
+		font-size: 0.9rem;
+	}
+
+	}/*追加指定ここまで*/
+
+	/*画面幅900px以上の追加指定*/
+	@media screen and (min-width:900px) {
+
+	.flow-step {
+		padding: 2rem;
+	}
+
+	.flow-number {
+		min-width: 60px;
+	}
+
+	.flow-number .step-num {
+		font-size: 2.5rem;
+	}
+
+	.flow-content h3 {
+		font-size: 1.3rem;
+	}
+
+	}/*追加指定ここまで*/
